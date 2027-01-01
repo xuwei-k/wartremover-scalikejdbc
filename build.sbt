@@ -6,7 +6,7 @@ import sbtrelease.Git
 val Scala212 = "2.12.21"
 
 val scalikejdbcVersion = "4.3.5"
-val wartremoverVersion = "3.6.3"
+val wartremoverVersion = "3.7.0"
 
 val projectName = "wartremover-scalikejdbc"
 
